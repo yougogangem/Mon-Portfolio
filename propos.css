@@ -1,0 +1,65 @@
+/* Style global */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5edf2;
+    color: #333;
+}
+
+/* Barre de navigation */
+.navbar {
+    background-color: #030303;
+    padding: 10px 0;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+.navbar ul li {
+    margin: 0 15px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    color: #ecf0f1;
+    font-weight: bold;
+    padding: 6px 12px;
+    transition: background 0.3s;
+}
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    background-color: #ec9006;
+    border-radius: 4px;
+}
+
+/* Conteneur principal */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+.container h1 {
+    text-align: left;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Boîtes colorées */
+.box {
+    background-color: #ffffff84;
+    border-left: 6px solid #121213;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.box h2 {
+    margin-top: 0;
+    color: #151515;
+}
+.box ul {
+    margin: 10px 0 0 20px;
+}
